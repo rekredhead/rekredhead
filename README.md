@@ -37,9 +37,3 @@ I enjoy solving problems by breaking them down to small manageable issues.<br/>
 <img align="left" width="40em" style="padding-right:10px;" title="VueJS" alt="VueJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" />&nbsp;
 
 <br />
-
-## My GitHub Statistics
-<div>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=rekredhead" alt="My Top Languages"/>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rekredhead" alt="My Top Languages"/>
-</div>
