@@ -12,7 +12,6 @@ I enjoy solving problems by breaking them down to small manageable issues.<br/>
 <img align="left" width="40em" style="padding-right:10px;" title="Typescript" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Git" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="NodeJS" alt="NodeJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />&nbsp;
-<img align="left" width="40em" style="padding-right:10px;" title="ExpressJS" alt="Express" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" />&nbsp;
 <img align="left" width="40px" style="padding-right:10px;" title="MySQL" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Python" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Arduino" alt="Arduino" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" />&nbsp;
@@ -20,7 +19,6 @@ I enjoy solving problems by breaking them down to small manageable issues.<br/>
 <img align="left" width="40em" style="padding-right:10px;" title="Android Studio" alt="Android Studio" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Bash" alt="Bash" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="C" alt="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />&nbsp;
-<img align="left" width="40em" style="padding-right:10px;" title="Bun" alt="Bun" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bun/bun-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Cassandra" alt="Cassandra" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cassandra/cassandra-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="D3.js" alt="D3.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/d3js/d3js-original.svg" />&nbsp;
 <img align="left" width="40em" style="padding-right:10px;" title="Docker" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />&nbsp;
